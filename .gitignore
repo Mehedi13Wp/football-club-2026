@@ -1,0 +1,27 @@
+.import/
+.godot/
+Logs/
+Builds/
+.reset-backups/
+.local-android/
+.android/
+*.keystore
+*.jks
+.env
+
+tools/video-analysis/
+
+tools/downloads/
+tools/asset-review/
+
+android/
+Saves/
+*.password
+
+# Local credentials and non-shipping asset review
+.env.*
+*.p12
+*.pfx
+*.pem
+*.key
+assets/ui/home/portraits-preview/

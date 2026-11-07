@@ -1,0 +1,28 @@
+Football Club 2026 - Privacy Policy
+Developer: Mehedi13Wp. Intended audience: ages13 and older.
+Online policy: https://mehedi13wp.github.io/football-club-2026/privacy-policy.html
+
+INFORMATION COLLECTION AND SHARING
+The current game operates offline. It does not collect, transmit, sell or share personal information through the game. There is no account registration, sign-in, advertising, analytics, in-app purchases or developer-operated server connection.
+
+LOCAL GAME INFORMATION
+Club details, settings, match progress and earned virtual coins stay on your device. The game does not upload or automatically synchronise them to a developer server or transfer them to another device.
+
+RETENTION AND DELETION
+Local information remains until reset or removed. Clear the app's storage in Android Settings or uninstall the app to remove it; progress may be permanently lost. The developer has no server copy.
+
+PERMISSIONS AND SECURITY
+The current release does not request access to contacts, camera, microphone, location or shared photos/files. Protect access to your device to protect local progress. No personal information is collected from players, including children.
+
+PRIVACY QUESTIONS AND SUPPORT
+Contact the developer using the public policy repository:
+https://github.com/Mehedi13Wp/football-club-2026/issues/new
+A GitHub account is required. Issues are public; do not post passwords, private identifiers or other sensitive information. Information voluntarily posted is used to answer enquiries and investigate reported problems. GitHub handles its account and website data under its own privacy statement.
+
+GOOGLE PLAY AND THE POLICY WEBSITE
+Google Play may handle download, distribution and diagnostic information under Google's policies, separately from the game's offline processing. The policy website is hosted by GitHub Pages; GitHub may process visitor information such as IP addresses. No analytics, advertising scripts or external fonts were added to that policy page.
+GitHub privacy statement:
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+POLICY UPDATES
+If features or information-handling practices change, the online policy will be updated with a revised effective date. The in-app summary mirrors the existing online policy, with the selected13+ audience and current version-neutral wording.

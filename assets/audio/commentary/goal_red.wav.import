@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/goal_red.wav-ec001263159537f24f1d4de952bb675a.sample"
+
+[deps]
+
+source_file="res://assets/audio/commentary/goal_red.wav"
+dest_files=[ "res://.import/goal_red.wav-ec001263159537f24f1d4de952bb675a.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/goal.wav-9ba9d1c7a6ac5c6635fc13e95c384f3f.sample"
+
+[deps]
+
+source_file="res://assets/audio/announcer/goal.wav"
+dest_files=[ "res://.import/goal.wav-9ba9d1c7a6ac5c6635fc13e95c384f3f.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

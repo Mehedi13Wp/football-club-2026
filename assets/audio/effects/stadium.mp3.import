@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/stadium.mp3-829e9659b06d39c755f35f644d45a7fe.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/effects/stadium.mp3"
+dest_files=[ "res://.import/stadium.mp3-829e9659b06d39c755f35f644d45a7fe.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

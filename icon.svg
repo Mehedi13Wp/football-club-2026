@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Football Club 2026 original FC mark</title>
+  <rect width="512" height="512" rx="112" fill="#101018"/>
+  <rect x="21" y="21" width="470" height="470" rx="93" fill="none" stroke="#343440" stroke-width="3"/>
+  <path d="M75 104H437" stroke="#E81738" stroke-width="10"/>
+  <path d="M110 145H238V190H157V228H225V273H157V367H110Z" fill="#F6F7FA"/>
+  <path d="M416 145H306L270 181V331L306 367H416V322H325L317 314V198L325 190H416Z" fill="#E81738"/>
+  <path d="M91 418H203M309 418H421" stroke="#6E6E80" stroke-width="4"/>
+  <circle cx="256" cy="418" r="25" fill="#F6F7FA"/>
+  <path d="M256 403L270 413L265 429H247L242 413Z" fill="#101018"/>
+</svg>

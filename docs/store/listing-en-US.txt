@@ -1,0 +1,35 @@
+DEFAULT LANGUAGE: English (United States) - en-US
+
+APP NAME
+Football Club 2026
+
+SHORT DESCRIPTION
+Build your club and play offline 11v11 football matches, leagues and cups
+
+FULL DESCRIPTION
+Create your club and take to the pitch in Football Club 2026, an offline 3D football game with 11-a-side matches against AI opponents.
+
+YOUR CLUB, YOUR COLOURS
+Choose your club name, kit colour and badge. Keep your club progress on your device without an email address or sign-in.
+
+PLAY YOUR WAY
+Jump into a Quick Match, compete in a league, enter a knockout cup or practise in Training. Matches last three minutes, making it easy to play a short session.
+
+TAKE CONTROL
+Use the on-screen joystick to move, pass to teammates, hold Sprint to accelerate and charge your shots before releasing. Switch between players and challenge opponents when they have possession.
+
+MATCHDAY PRESENTATION
+Play in a stadium with spectators, a match scoreboard and timer, crowd audio and English match commentary. Goals trigger an automatic replay that you can skip.
+
+EARN CLUB COINS
+Start your first club with 2 million virtual coins. Match wins earn 1 million; losses deduct up to 1 million. Confirming an early exit from an unfinished match also deducts up to 1 million. When your balance is below 2 million, request 2 million coins up to three times in a rolling 24-hour period. Coins have no cash value.
+
+PLAYER TRANSFERS
+Transfers and Buy Players are Coming Soon and are not available in this version.
+
+OFFLINE PLAY
+No internet connection is needed for matches. There are no ads or in-app purchases in this version. Opening privacy and support websites uses your browser and requires an internet connection.
+
+Your club and progress are saved locally. Clearing the app's storage or uninstalling it may permanently remove your progress. There is no cloud synchronisation.
+
+This is an original football game with fictional clubs. It is not affiliated with FIFA, UEFA, any football league or any professional club.

@@ -1,0 +1,9 @@
+# AI and controls implementation brief
+
+Research: Craig Reynolds, Steering Behaviors for Autonomous Characters (https://www.red3d.com/cwr/steer/); Marco Fazio, Virtual Joystick Godot (https://github.com/MarcoFazioRandom/Virtual-Joystick-Godot). Concepts consulted; implementation is original and no external plugin/code copied. Current Godot4 joystick API is not used in this Godot3 project.
+
+## Working implementation prompt
+Improve the existing Android 5v5 football game on D: without changing the engine or user team size. Prioritize comfortable input and legible football decisions. Use one predictive pressing defender, other goal-side covers, separated attacking support lanes and teammate separation. CPU carriers must find unobstructed receivers under pressure and shoot away from the keeper. Avoid hidden speed advantages: human sprint must outrun standard CPU movement. Preserve ball possession, explicit releases and whole-ball goal scoring. Add a separately held sprint touch, smooth deadzone, joystick-directed pass selection, defensive press assistance overridden by manual movement and a nearby tackle with cooldown. Keep screen-relative movement and independent touch indices. Test decisions and input combinations, export a versioned APK, publish source to the existing feature branch and install on the authorized USB phone when available. Report phone comfort as awaiting user feedback rather than equating unit checks with playability.
+
+## This implementation
+Original tactical controller: scripts/team_tactics.gd. CPU speed6.0, user6.2/sprint7.4. Context PASS/PRESS and SHOOT/TACKLE. Tackle range1.8m and cooldown0.8s. Short press-assist window0.8s; manual stick overrides. Analog deadzone10% remapped continuously to full strength. Aim-weighted passing penalizes obstructed lanes. These are initial tuning values, not a claim of commercial-game parity.

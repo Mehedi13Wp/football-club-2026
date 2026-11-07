@@ -1,0 +1,7 @@
+# Natural corner positioning and size review
+
+Corner attackers now occupy an irregular group around the goal: six near/far/central and second-ball runners, one short option and two covering players. Six defenders mark different runners with individual goal-side/lateral offsets; four defenders keep zonal/short-option cover. Each corner chooses bounded initial variation once, so targets remain stable between frames. Preparation uses small individual feints, and the cross triggers staggered curved runs into separate receiving areas. Markers anticipate their runner's movement. The routine expires after 2.8 seconds of live ball time, or clears on reset/new restart. CPU corners deliver a cross. These changes do not add heading or a full set-piece rules system.
+
+Native previews: Logs/corner-position-preview.png, Logs/size-current-preview.png, Logs/size-proposed-preview.png. Proposed size remains preview-only: player visual scale 1.485 (+10%) and ball radius 0.16065 (+5%). Production remains player scale 1.35 and ball radius 0.153 pending size approval. Player movement speed is unchanged. The screenshots are rendered by the game.
+
+Restart/power and team-shape regressions passed. corner_size_preview.gd checks both teams and both wings for role coverage, varied depths, opponent distance, six separate marks, actual preparation movement and run expiry, and renders the previews. Phone validation remains pending. No new APK/AAB is provided for this preview. Final AAB generation requires the user's explicit request.

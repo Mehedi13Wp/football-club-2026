@@ -1,0 +1,17 @@
+# Goalkeeper catch, jump and recovery: 0.13.4
+
+Replaces body-centred ball holds with wrist-aligned catches and hand-held distribution. Saves anticipate incoming trajectories up to 0.42 seconds before the keeper plane, within bounded lateral/height reach. A swept ball-segment/wrist check is required for contact. Reachable lower-power shots are caught; stronger/wide one-hand contacts are parried. A catch holds for 1.15 seconds, follows the hands during recovery, then releases a pass from hand height with a follow-through pose.
+
+Two-hand IK solves each elbow independently around the ball. Open fingers approach the ball; grip closes on a hold. Original keeper glove meshes attach to the wrist bones. High saves include a timed jump, knee tuck and landing. Low/side saves include knee bend, torso/pelvis rotation and lateral reach. Foot-height correction prevents landing through the pitch. Save/reach/hold/release states are recorded for goal replay. Existing outfield movement, pitch, controls and production sizes are retained.
+
+Validation: the new keeper_hands_test simulates 0.75/1.55/2.35 m incoming shots at 16 and 28 m/s: six catch/parry scenarios passed, plus hand attachment, hand-release and reset checks. Keeper-motion, AI comfort, gameplay, arms, replay and Training suites passed (7 affected suites total). Immediate-catch regression now uses chest height with actual reachable hands, and allows the longer hold/recovery. Native catch/jump/side-save previews are rendered by keeper_human_preview.gd in Logs/keeper-human-*.png. Animation is procedural, not newly licensed motion capture. Phone acceptance and sustained performance are pending.
+
+USB build 0.13.4 / code34. No AAB generation or Play upload requested or performed.
+
+## 0.14.0: challenge a dribbling attacker
+
+The previous shot-prediction path ignored any ball with an owner. A keeper could react to a free shot but remain on the goal line while an attacker dribbled directly across the goal mouth.
+
+The keeper now closes down a nearby opposition carrier inside its own penalty area, narrows the angle and uses the low two-hand smother pose when actual glove/wrist contact occurs. Challenge movement can reach 6.2 m/s; ordinary keeper positioning retains its existing cap. Controlled balls are evaluated against the carrier speed so the dribble attachment correction does not look like an incoming high-speed shot. Friendly possession and balls outside the penalty area cannot trigger a hand catch. A keeper is excluded from generic outfield foot-possession acquisition, keeping catches and held-ball distribution under the hand-state controller.
+
+keeper_one_v_one_test uses an actual moving ball carrier, keeper movement, visual hand poses, possession updates and physics frames. Eight central/across-goal scenarios cover both teams at normal and sprint speed; each requires a contact catch before the ball passes the keeper, visible keeper advance and no inappropriate ground-save jump. Friendly possession and penalty-area guards are also checked. These checks passed together with the six existing low/chest/high incoming-shot hand-contact cases. Actual phone balance and appearance still require user testing; this is not a guarantee that every shot will be saved.
