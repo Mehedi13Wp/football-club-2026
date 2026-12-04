@@ -1,5 +1,9 @@
 param([Parameter(Mandatory=$true)][string]$ApkPath)
 $ErrorActionPreference='Stop'
+# Windows PowerShell 5.1 does not load ZipFile's assembly automatically.
+if (-not ('System.IO.Compression.ZipFile' -as [type])) {
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+}
 $archive=[System.IO.Compression.ZipFile]::OpenRead($ApkPath)
 try {
     $required=@('assets/players/adult/athlete.glb.import','assets/players/adult/athlete-mobile.glb.import','assets/players/jersey-numbers.png.import','assets/audio/music/prematch.ogg.import')
